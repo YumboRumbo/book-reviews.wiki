@@ -16,3 +16,13 @@
 | ISBN | string | Yes |
 | publisher | string | No |
 | publishDate | date | No |
+
+```json
+{
+  "author": "Sang Yum",
+  "title": "Motorcycles Guide",
+  "ISBN": "979-0-900908-68-1",
+  "publisher": "Penguin Books",
+  "publishDate": "Mon Jul  3 12:56:15 PDT 2017"
+}
+```
