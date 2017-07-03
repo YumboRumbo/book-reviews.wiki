@@ -4,7 +4,7 @@
 |------------|------|--------------|-------------------------------|
 | /books     | POST | [BookRequest](https://github.com/YumboRumbo/book-reviews/wiki/Book-Service#book-request)  | 200 OK, book id in header     |
 | /books/:id | PUT  | [BookRequest](https://github.com/YumboRumbo/book-reviews/wiki/Book-Service#book-request)  | 204 OK                        |
-| /books/:id | GET  | N/A          | 200 OK, BookResponse in body  |
+| /books/:id | GET  | N/A          | 200 OK, [BookResponse](https://github.com/YumboRumbo/book-reviews/wiki/Book-Service#book-response) in body  |
 | /books/:id | DELETE | N/A        | 204 OK                        |
 
 # Book Request
