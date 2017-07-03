@@ -26,3 +26,23 @@
   "publishDate": "Mon Jul  3 12:56:15 PDT 2017"
 }
 ```
+
+# Book Response
+
+| Field | Type |
+|--------|--------|
+| author | string |
+| title | string |
+| ISBN | string |
+| publisher | string |
+| publishDate | date |
+
+```json
+{
+  "author": "Sang Yum",
+  "title": "Motorcycles Guide",
+  "ISBN": "979-0-900908-68-1",
+  "publisher": "Penguin Books",
+  "publishDate": "Mon Jul  3 12:56:15 PDT 2017"
+}
+```
