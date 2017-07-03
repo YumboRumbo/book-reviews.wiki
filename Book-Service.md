@@ -7,6 +7,10 @@
 | /books/:id | GET  | N/A          | 200 OK, [BookResponse](https://github.com/YumboRumbo/book-reviews/wiki/Book-Service#book-response) in body  |
 | /books/:id | DELETE | N/A        | 204 OK                        |
 
+# Headers
+
+`Content-Type: application/json`
+
 # Book Request
 
 | Field | Type | Required |
