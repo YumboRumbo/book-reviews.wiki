@@ -2,6 +2,7 @@
 
 | Url        | Verb | Request      | Response                      |
 |------------|------|--------------|-------------------------------|
+| /books     | GET  | N/A          | Array of [BookResponse](Book-Service#book-response) in body | 200 OK |
 | /books     | POST | [BookRequest](Book-Service#book-request)  | 200 OK, book id in header     |
 | /books/:id | PUT  | [BookRequest](Book-Service#book-request)  | 204 OK                        |
 | /books/:id | GET  | N/A          | 200 OK, [BookResponse](Book-Service#book-response) in body  |
